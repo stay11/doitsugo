@@ -1,14 +1,14 @@
 ---
 layout: en
-title: "Privacy Policy - German Korean Chinese French"
+title: "Privacy Policy - Japanese Korean Chinese Vocab"
 ---
 [日本語](../privacy.html)
 
-# Privacy Policy - German Korean Chinese French
+# Privacy Policy - Japanese Korean Chinese Vocab
 
 Last updated: December 25, 2026
 
-German Korean Chinese French ("the app") is a German, Korean, Chinese and French vocabulary app that works without an account or login. The developer has no server that collects user information and never receives your study record.
+Japanese Korean Chinese Vocab ("the app") is a Japanese, Korean, Chinese, German and French vocabulary app that works without an account or login. The developer has no server that collects user information and never receives your study record.
 
 The app shows ads (banner and full-screen) through AdMob, an advertising service by Google LLC (see "2. Ads"). If you buy the one-time purchase "Remove Ads", no ads are shown.
 
@@ -69,8 +69,8 @@ When this policy changes, this page and the date above are updated. If a change 
 
 ## 10. Contact
 
-**hoshitan.support@icloud.com** (please put "DE/KO/ZH/FR" in the subject)
+**hoshitan.support@icloud.com** (please put "JA/KO/ZH/DE/FR" in the subject)
 
 ---
 
-HSK is administered by the Center for Language Education and Cooperation (China). TOPIK is administered by the National Institute for International Education (Korea). This app is not affiliated with, or endorsed by, any language test or organization.
+The JLPT is administered by the Japan Foundation and Japan Educational Exchanges and Services. HSK is administered by the Center for Language Education and Cooperation (China). TOPIK is administered by the National Institute for International Education (Korea). This app is not affiliated with, or endorsed by, any language test or organization.
